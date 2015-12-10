@@ -1,7 +1,7 @@
 # Welcome to the (b)org-webapper wiki!
 This is the official wiki page of WOSP, for help us organized better.
 
-## WOSP Team
+## Webapper Open Source Projects - members
 
  * Fonder & Leader: [Csaba Dobai (Assarte D'Raven)](https://github.com/assarte)
  * _...more?_
