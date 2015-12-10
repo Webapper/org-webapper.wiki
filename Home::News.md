@@ -5,7 +5,7 @@
 
 This means, from now on, any of our future contributors could ask for an OS license from JetBrains (or by me) to code & build a better world by contributing to WOSP.
 
-_Let's go ship with us!_
+_Let's go ship with us!_<br>
 https://github.com/Webapper
 
 ***
